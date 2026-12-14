@@ -1,0 +1,22 @@
+{
+  "stats": {
+    "drugs_in_file": 10562,
+    "drugs_kept_train": 3792,
+    "qa_pairs": 31379,
+    "text_chars": 8598579,
+    "drugs_kept_val": 57,
+    "skipped_little_text": 6713
+  },
+  "fields": {
+    "description": 3838,
+    "indication": 3066,
+    "pharmacodynamics": 2271,
+    "mechanism-of-action": 2898,
+    "toxicity": 1635,
+    "metabolism": 1585,
+    "absorption": 1660,
+    "half-life": 1666,
+    "route-of-elimination": 1189,
+    "protein-binding": 1255
+  }
+}
